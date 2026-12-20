@@ -37,11 +37,25 @@
             background: #ffffff40;
             transform: translateY(-5px);
         }
+        @media (max-height: 600px) {
+            h1 { margin: 12px 0; font-size: 32px; }
+            a { margin: 8px; padding: 14px; }
+        }
+        @media (max-height: 600px) and (min-width: 600px) {
+            body {
+                display: grid;
+                grid-template-columns: repeat(2, max-content);
+                align-content: center;
+            }
+            h1 { grid-column: 1 / -1; text-align: center; }
+        }
     </style>
 </head>
 <body>
     <h1>game</h1>
     <a href="./wind.html">风之弦歌</a>
     <a href="./ball.html?v=2">斗球</a>
+    <a href="./delivery.html?v=1">飞行送外卖</a>
+    <a href="./football.html?v=1">飞行足球</a>
 </body>
 </html>
